@@ -44,7 +44,7 @@ The main objectives of this homelab are:
 
 This homelab is divided into several learning areas to cover important Windows 11 administration and IT Support responsibilities.
 
-### 4.1 Windows System Administration
+###[4.1 Windows System Administration](4.1 Windows System Administration.md)
 ### 4.2 User Account and Permission Management
 ### 4.3 Windows Administrative Tools
 ### 4.4 Windows Networking Configuration
